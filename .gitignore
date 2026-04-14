@@ -4,9 +4,6 @@
 # Node
 node_modules/
 
-# Generated prompt files (may contain sensitive content)
-*-prompts.json
-
 # Reference photos
 ref_*.jpg
 ref_*.png
